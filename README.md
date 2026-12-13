@@ -41,4 +41,4 @@ git clone (https://pseudo-dino-game.netlify.app/)
 
 
 ### Live Demo
-[Add your GitHub Pages link here once enabled]
+https://github.com/shagunchaudhary2110-hub/Pseudo-Dino-Game-
