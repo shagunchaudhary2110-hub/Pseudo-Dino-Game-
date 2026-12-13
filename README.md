@@ -35,10 +35,10 @@ The game was built step by step with AI prompts, describing the mechanics, visua
 
 ### Getting Started
 ```bash
-git clone (https://pseudo-dino-game.netlify.app/)
+git clone https://github.com/shagunchaudhary2110-hub/Pseudo-Dino-Game-.git
+cd Pseudo-Dino-Game-
 # then open index.html in Google Chrome
-```[dinoindex.html](https://github.com/user-attachments/files/36281013/dinoindex.html)
-
+```
 
 ### Live Demo
-https://github.com/shagunchaudhary2110-hub/Pseudo-Dino-Game-
+Play it in your browser: https://pseudo-dino-game.netlify.app/
